@@ -94,5 +94,17 @@
     "mp3_audiobook": "",
     "mp3_soundtrack": "",
     "wattpad": "https://www.wattpad.com/story/420186125-escape-earth"
+  },
+  {
+    "title": "Escape Earth 2",
+    "cover": "covers/cover-escapearth2.png",
+    "status": "Completed CC BY NC ND",
+    "rating": "PG",
+    "mature": "No",
+    "audiobook": "No",
+    "epub": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth2/escapeearth2.epub",
+    "mp3_audiobook": "",
+    "mp3_soundtrack": "",
+    "wattpad": "https://www.wattpad.com/story/420523275-escape-earth-2"
   }
 ]
