@@ -89,9 +89,9 @@
     "status": "Completed CC BY NC ND",
     "rating": "PG-13",
     "mature": "No",
-    "audiobook": "No",
+    "audiobook": "Yes",
     "epub": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth/escapeearth-completed.epub",
-    "mp3_audiobook": "",
+    "mp3_audiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth_imageaudiobook/Escape.Earth.1.mp4",
     "mp3_soundtrack": "",
     "wattpad": "https://www.wattpad.com/story/420186125-escape-earth"
   },
