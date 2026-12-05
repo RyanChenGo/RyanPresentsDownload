@@ -124,12 +124,12 @@
                     const rating = book.rating || "N/A";
                     const mature = book.mature || "N/A";
                     const audiobook = book.audiobook || "N/A";
-                    const readOutLoud = book.readOutLoud || "N/A";
+                    const readOutLoud = book.imageaudiobook || "N/A";
 
                     // 生成按钮 HTML（如果 JSON 里没有链接，就不显示按钮）
                     let buttonsHTML = '';
                     if (book.epub) buttonsHTML += `<a href="${book.epub}" class="btn" download>Book epub download</a>`;
-                    if (book.mp3_audiobook) buttonsHTML += `<a href="${book.mp3_audiobook}" class="btn" download>ReadOutLoud-Book mp3 download</a>`;
+                    if (book.mp3_audiobook) buttonsHTML += `<a href="${book.mp3_audiobook}" class="btn" download>ImageAudiobook/Audiobook mp3/mp4 download</a>`;
                     if (book.mp3_soundtrack) buttonsHTML += `<a href="${book.mp3_soundtrack}" class="btn" download>Book mp3 Soundtrack download</a>`;
                     if (book.wattpad) buttonsHTML += `<a href="${book.wattpad}" class="btn" target="_blank">Read book in Wattpad</a>`;
 
@@ -143,7 +143,7 @@
                                 <h2>${book.title}</h2>
                                 
                                 <div class="info-line"><strong>Audiobook:</strong> ${audiobook}</div>
-                                <div class="info-line"><strong>ReadOutLoud:</strong> ${readOutLoud}</div>
+                                <div class="info-line"><strong>ImageAudiobook:</strong> ${readOutLoud}</div>
                                 <div class="info-line"><strong>Status:</strong> ${status}</div>
                                 <div class="info-line"><strong>Rating:</strong> ${rating}</div>
                                 <div class="info-line"><strong>Mature:</strong> ${mature}</div>
