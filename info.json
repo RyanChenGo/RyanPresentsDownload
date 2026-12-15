@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Escape, Earth 2",
+    "status": "Completed",
+    "mature": "no",
+    "wattlink": "https://www.wattpad.com/story/420523275-escape-earth-2",
+    "cover": "covers/cover-escapearth2.png",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth2/escapeearth2.epub",
+    "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth2_imageaudiobook/Escape.Earth.2.mp4"
+  },
+  {
+    "name": "Escape, Earth 1",
+    "status": "Completed",
+    "mature": "no",
+    "wattlink": "https://www.wattpad.com/story/420186125-escape-earth",
+    "cover": "covers/cover-escape.png",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth/escapeearth-completed.epub",
+    "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/escapeearth_imageaudiobook/Escape.Earth.1.mp4"
+  },
+  {
+    "name": "Blackhole",
+    "status": "Completed",
+    "mature": "no",
+    "wattlink": "https://www.wattpad.com/story/419752026-blackhole",
+    "cover": "covers/cover-blackholescifi.png",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/blackhole/blackhole-completed.epub",
+    "imageaudiobook": ""
+  },
+  {
+    "name": "Him, Alex",
+    "status": "Completed",
+    "mature": "yes",
+    "wattlink": "https://www.wattpad.com/story/419668910-him-alex",
+    "cover": "covers/alex-cover-safe.jpg",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/himalex/himalex_finished.epub",
+    "imageaudiobook": ""
+  },
+  {
+    "name": "Future 9999",
+    "status": "Archived",
+    "mature": "no",
+    "wattlink": "",
+    "cover": "covers/cover-future9999.jpeg",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/future9999/future9999_completed.epub",
+    "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/future9999-audio/future9999.mp3"
+  },
+  {
+    "name": "Internet World",
+    "status": "Completed",
+    "mature": "no",
+    "wattlink": "https://www.wattpad.com/story/419436717-internet-world",
+    "cover": "covers/cover-internetworld.jpeg",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Internetworld-finished/internetworld_finished.epub",
+    "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Internetworld-finishedaudio/internetworld.mp3"
+  },
+  {
+    "name": "Il reste 99 nuits",
+    "status": "Completed",
+    "mature": "yes",
+    "wattlink": "https://www.wattpad.com/story/419174136-il-reste-99-nuits-avant-ton-mort",
+    "cover": "covers/cover.jpeg",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Iltereste99nuits-10nov2026/ilreste99nuits_finished.epub",
+    "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Iltereste99nuits-10nov2026audio/audiobook.zip"
+  }
+]
