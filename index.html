@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Archive</title>
+    <style>
+        /* 背景使用微妙的线性渐变，告别枯燥的白 */
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        
+        .container { max-width: 800px; margin: 0 auto; }
+
+        .book-card { 
+            background: rgba(255, 255, 255, 0.7); /* 半透明玻璃感 */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        .book-card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.25);
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .cover { width: 90px; height: 120px; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .ongoing { border-left: 6px solid #4a90e2; cursor: pointer; }
+        .mature { color: #e11d48; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        
+        a { display: inline-block; margin-right: 15px; color: #4a90e2; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        a:hover { text-decoration: underline; color: #2c3e50; }
+        
+        h1 { color: #2d3436; text-align: center; margin-bottom: 40px; font-weight: 800; letter-spacing: -1px; }
+        .error { color: #e11d48; text-align: center; font-size: 1.2rem; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Archive</h1>
+    <div id="archive">Loading...</div>
+</div>
+
+<script>
+// 这里保持逻辑不变...
+fetch('info.json')
+    .then(res => res.ok ? res.json() : Promise.reject())
+    .then(data => {
+        const container = document.getElementById('archive');
+        container.innerHTML = '';
+        const order = { "Ongoing": 1, "Completed": 2, "Archived": 3 };
+        data.sort((a, b) => order[a.status] - order[b.status]);
+
+        data.forEach(book => {
+            const card = document.createElement('div');
+            card.className = `book-card ${book.status === 'Ongoing' ? 'ongoing' : ''}`;
+            if (book.status === 'Ongoing') card.onclick = () => window.location.href = book.wattlink;
+
+            card.innerHTML = `
+                <img src="${book.cover}" class="cover">
+                <div>
+                    <h3>${book.name} ${book.mature === 'yes' ? '<span class="mature">Mature</span>' : ''}</h3>
+                    <p style="color: #636e72; font-size: 0.9rem;">Status: ${book.status}</p>
+                    ${book.status !== 'Ongoing' ? `
+                        <a href="${book.wattlink}">Read Story</a>
+                        ${book.downloadbook ? `<a href="${book.downloadbook}">Download PDF</a>` : ''}
+                        ${book.imageaudiobook ? `<a href="${book.imageaudiobook}">Media Pack</a>` : ''}
+                    ` : '<span style="font-size: 0.9rem; color: #4a90e2; font-weight: 600;">Click to access live challenge</span>'}
+                </div>
+            `;
+            container.appendChild(card);
+        });
+    })
+    .catch(() => {
+        document.getElementById('archive').innerHTML = '<p class="error">Err: retry please</p>';
+    });
+</script>
+</body>
+</html>
