@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Archive</title>
+    <title>Ryan Presents Homepage - Download or view my story here</title>
     <style>
         /* 背景使用微妙的线性渐变，告别枯燥的白 */
         body { 
@@ -75,8 +75,8 @@ fetch('info.json')
                     <p style="color: #636e72; font-size: 0.9rem;">Status: ${book.status}</p>
                     ${book.status !== 'Ongoing' ? `
                         <a href="${book.wattlink}">Read Story</a>
-                        ${book.downloadbook ? `<a href="${book.downloadbook}">Download PDF</a>` : ''}
-                        ${book.imageaudiobook ? `<a href="${book.imageaudiobook}">Media Pack</a>` : ''}
+                        ${book.downloadbook ? `<a href="${book.downloadbook}">Download EPUB</a>` : ''}
+                        ${book.imageaudiobook ? `<a href="${book.imageaudiobook}">Download MP4/MP3</a>` : ''}
                     ` : '<span style="font-size: 0.9rem; color: #4a90e2; font-weight: 600;">Click to access live challenge</span>'}
                 </div>
             `;
