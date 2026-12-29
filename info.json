@@ -61,5 +61,14 @@
     "cover": "covers/cover.jpeg",
     "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Iltereste99nuits-10nov2026/ilreste99nuits_finished.epub",
     "imageaudiobook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/Iltereste99nuits-10nov2026audio/audiobook.zip"
+  },
+  {
+    "name": "The Amazing Digital Circus: Exit",
+    "status": "Completed",
+    "mature": "no",
+    "wattlink": "https://www.wattpad.com/story/421862189-the-amazing-digital-circus-e-x-i-t",
+    "cover": "covers/cov-exit.jpeg",
+    "downloadbook": "https://github.com/RyanChenGo/RyanPresentsDownload/releases/download/tadcexit/TADC_exit.pdf",
+    "imageaudiobook": ""
   }
 ]
